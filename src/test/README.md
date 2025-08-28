@@ -14,6 +14,7 @@ Maven Surefire 3.2.5
 
 ## Proje Yapısı
 
+```
 test
 ├─ java
 │  ├─ bdd
@@ -31,7 +32,7 @@ test
 └─ resources
    └─ features
       └─ booking_flow.feature            # Gherkin senaryoları (Background + @smoke + @outline)
-
+```
 
 ## Çalıştırma
 
