@@ -35,7 +35,8 @@ test
 ```
 
 ## Çalıştırma
-
+```sh
 mvn test
 mvn test -Dcucumber.filter.tags='@smoke'
 mvn test -Dcucumber.filter.tags='@outline'
+```
